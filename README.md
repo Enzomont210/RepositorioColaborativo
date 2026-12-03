@@ -8,5 +8,5 @@ Breve explicación de qué trata tu análisis estadístico.
 - README.md: documentación del proyecto
 
 ## Autor
-Lucia
-Enzo
+Lucia, Enzo, Ana, Cyntia
+
